@@ -48,8 +48,6 @@ Or via Smithery: search **hireforge-mcp**.
 ### 💳 Pay with Card / PayPal (Gumroad)
 👉 **[Get Pro Access — amygraphics.gumroad.com/l/mcp-pro](https://amygraphics.gumroad.com/l/mcp-pro)**
 
-### ◎ Pay with Solana (USDC)
-Send to this wallet, then POST your tx signature to `/verify-solana`:
 
 ```
 8sDLX3okSV974wdjdeKhN9uWLZDr45DeGCJ28zgTLEdJ
